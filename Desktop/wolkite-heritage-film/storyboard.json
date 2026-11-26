@@ -1,0 +1,21 @@
+{
+  "title": "Echoes in the Wind: Traditional Kite Craft",
+  "fps": 24,
+  "resolution": "1920x1080",
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_sec": 6.0,
+      "prompt": "Golden hour over a coastal ridge, traditional bamboo-and-silk kite rising against warm clouds, documentary film grain",
+      "narration": "Long before modern flight, artisans shaped wind from split bamboo and paper.",
+      "music_mood": "contemplative_acoustic"
+    },
+    {
+      "id": "shot_02",
+      "duration_sec": 5.0,
+      "prompt": "Close-up of weathered hands tying cotton bridle lines onto a painted kite frame on a wooden workbench",
+      "narration": "Every knot balances tension and lift.",
+      "music_mood": "contemplative_acoustic"
+    }
+  ]
+}

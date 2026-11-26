@@ -1,0 +1,2 @@
+{"run_id": "run_001", "timestamp": "2026-11-26T10:00:00Z", "stage": "validate", "status": "success", "cost_usd": 0.0}
+{"run_id": "run_001", "timestamp": "2026-11-26T10:02:15Z", "stage": "assemble", "status": "success", "cost_usd": 0.42}
