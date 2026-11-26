@@ -1,0 +1,95 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wolkite Heritage Film Storyboard",
+  "type": "object",
+  "required": ["project", "shots", "end_card"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": [
+        "title",
+        "title_am",
+        "language",
+        "target_duration_seconds",
+        "audience",
+        "purpose"
+      ],
+      "properties": {
+        "title": {"type": "string"},
+        "title_am": {"type": "string"},
+        "language": {"type": "string"},
+        "target_duration_seconds": {
+          "type": "integer",
+          "minimum": 60,
+          "maximum": 90
+        },
+        "audience": {"type": "string"},
+        "purpose": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration_seconds",
+          "narration_am",
+          "subtitle_en",
+          "image_prompt",
+          "motion_prompt",
+          "music_cue"
+        ],
+        "properties": {
+          "id": {"type": "string"},
+          "duration_seconds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          },
+          "narration_am": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subtitle_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image_prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "motion_prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "music_cue": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "required": [
+        "duration_seconds",
+        "text_am",
+        "text_en"
+      ],
+      "properties": {
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 10
+        },
+        "text_am": {"type": "string"},
+        "text_en": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

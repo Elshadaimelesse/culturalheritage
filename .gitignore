@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+
+outputs/audio/*
+outputs/images/*
+outputs/video/*
+outputs/clips/*
+
+!outputs/audio/.gitkeep
+!outputs/images/.gitkeep
+!outputs/video/.gitkeep
+!outputs/clips/.gitkeep

@@ -1,0 +1,90 @@
+
+{
+  "project": {
+    "title": "The Heritage of Wolkite",
+    "title_am": "የወልቂጤ ታሪክ",
+    "language": "Amharic",
+    "target_duration_seconds": 85,
+    "audience": "Wolkite and Gurage communities, Ethiopian youth, heritage audiences",
+    "purpose": "To encourage pride in Wolkite's history, Gurage culture, traditions, and future"
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_seconds": 8,
+      "narration_am": "በደቡብ ኢትዮጵያ የጉራጌ ምድር ላይ፣ ታሪክና ባህል የተሸከመች ከተማ ትገኛለች። ይህችም ወልቂጤ ናት።",
+      "subtitle_en": "In the Gurage lands of southern Ethiopia stands a town rich in history and culture: Wolkite.",
+      "image_prompt": "Cinematic documentary establishing view of Wolkite, Gurage region, Ethiopia, Ethiopian highland landscape, morning sunlight, authentic local environment, traditional cultural documentary style.",
+      "motion_prompt": "Slow cinematic forward movement revealing the town and surrounding highlands.",
+      "music_cue": "Gentle traditional Ethiopian instrumental introduction."
+    },
+    {
+      "id": "shot_02",
+      "duration_seconds": 10,
+      "narration_am": "የወልቂጤ ታሪክ በአንድ ቀን የተጀመረ አይደለም። የአካባቢው ማኅበረሰቦች፣ የንግድ ግንኙነቶችና የትውልድ ትውስታዎች የከተማዋን ማንነት ገንብተዋል።",
+      "subtitle_en": "Wolkite's history did not begin in a single day. Local communities, trade connections, and generations of memories have shaped its identity.",
+      "image_prompt": "Respectful historical reconstruction of an early Gurage settlement, traditional Ethiopian houses, rural paths, green highlands, historically inspired local clothing, documentary realism.",
+      "motion_prompt": "Slow pan across traditional homes and a rural path.",
+      "music_cue": "Soft reflective traditional strings."
+    },
+    {
+      "id": "shot_03",
+      "duration_seconds": 10,
+      "narration_am": "በአካባቢው የታሪክ ትውስታዎች ውስጥ ስለ ከተማዋ እድገት የሚነገሩ ታሪኮች አሉ፤ እነዚህም የወልቂጤን የጋራ ትውስታ ይጠብቃሉ።",
+      "subtitle_en": "Local memories preserve stories of the town's growth and the shared experiences of its people.",
+      "image_prompt": "Traditional Gurage marketplace reconstruction, local traders exchanging agricultural products, traditional clothing, historical Ethiopian market atmosphere, cinematic documentary style.",
+      "motion_prompt": "Gentle tracking movement through a traditional market scene.",
+      "music_cue": "Light rhythmic traditional percussion."
+    },
+    {
+      "id": "shot_04",
+      "duration_seconds": 10,
+      "narration_am": "እ.ኤ.አ. በ1936 በጣሊያን ወረራ ዘመን፣ ወልቂጤ ከተማ መሆኗና ለምዕራብ ጉራጌ የአስተዳደር መቀመጫ መሆኗ በታሪክ ምንጮች ተመዝግቧል።",
+      "subtitle_en": "Historical sources record Wolkite as a town and an Italian administrative residence for Western Gurage in 1936 CE.",
+      "image_prompt": "Historical documentary reconstruction of Wolkite during the 1930s, period-inspired Ethiopian town architecture, respectful historical setting, muted archival color palette, no invented identifiable historical figures.",
+      "motion_prompt": "Slow cinematic push toward a period-inspired administrative building.",
+      "music_cue": "Serious restrained historical transition."
+    },
+    {
+      "id": "shot_05",
+      "duration_seconds": 12,
+      "narration_am": "የጉራጌ ባህል በእንግዳ ተቀባይነትና በጋራ መኖር ይታወቃል። የቡና ሥነ ሥርዓት የውይይትና የመተሳሰብ መድረክ ነው።",
+      "subtitle_en": "Gurage culture is rich in hospitality and community. The coffee ceremony creates a space for conversation and togetherness.",
+      "image_prompt": "Authentic Gurage Ethiopian coffee ceremony, traditional jebena coffee pot, small cups, incense, welcoming family gathering, culturally accurate clothing, warm natural light, documentary photography.",
+      "motion_prompt": "Slow close-up movement from the jebena to the coffee cups and welcoming gathering.",
+      "music_cue": "Warm traditional melody."
+    },
+    {
+      "id": "shot_06",
+      "duration_seconds": 12,
+      "narration_am": "እንሰት በአካባቢው ሕይወት ውስጥ ልዩ ቦታ አለው። ከእርሻ እስከ ምግብ፣ የቤተሰብ ኑሮንና የባህል እውቀትን ያገናኛል።",
+      "subtitle_en": "Enset has a special place in local life. From farming to food, it connects family life and cultural knowledge.",
+      "image_prompt": "Gurage traditional enset farming and food preparation, green enset plants, traditional food preparation, authentic Ethiopian rural life, respectful documentary photography.",
+      "motion_prompt": "Slow movement from enset plants to traditional food preparation.",
+      "music_cue": "Gentle earthy traditional rhythm."
+    },
+    {
+      "id": "shot_07",
+      "duration_seconds": 9,
+      "narration_am": "ዛሬ ወልቂጤ የትምህርት፣ የንግድና የልማት ማዕከል ሆና ትቀጥላለች፤ ከትናንት ቅርስ ወደ ነገ ተስፋ ትጓዛለች።",
+      "subtitle_en": "Today, Wolkite continues as a centre of education, trade, and development, moving from yesterday's heritage toward tomorrow's hope.",
+      "image_prompt": "Present-day Wolkite town, authentic modern streets, educational institutions, local businesses, people walking, Ethiopian highland town, cinematic documentary photography.",
+      "motion_prompt": "Smooth forward movement along a modern Wolkite street.",
+      "music_cue": "Music gradually becomes uplifting."
+    },
+    {
+      "id": "shot_08",
+      "duration_seconds": 10,
+      "narration_am": "የወልቂጤ ታሪክ የሕዝቧ ታሪክ ነው። ቅርሳችንን እንጠብቅ፣ ባህላችንን እናስተላልፍ፣ የነገዋንም ወልቂጤ በአንድነት እንገንባ።",
+      "subtitle_en": "Wolkite's history is the story of its people. Let us protect our heritage, pass on our culture, and build tomorrow's Wolkite together.",
+      "image_prompt": "Emotional closing scene showing a Gurage community together in a beautiful Ethiopian highland setting at golden hour, pride, unity, cultural heritage, cinematic documentary photography.",
+      "motion_prompt": "Slow cinematic pull-back from the community toward the landscape, gentle fade.",
+      "music_cue": "Emotional uplifting traditional musical ending."
+    }
+  ],
+  "end_card": {
+    "duration_seconds": 4,
+    "text_am": "የወልቂጤ ታሪክ | በAI የተዘጋጀ",
+    "text_en": "The Heritage of Wolkite | Made with AI"
+  }
+}
